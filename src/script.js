@@ -176,7 +176,7 @@ function countIterationsToTarget(start, multiplier, target) {
 
   while (start < target) {
     const next = start * multiplier;
-    if (next <= start || ( multiplier < 0 && next < target && next * multiplier === start)) {
+    if (next === start || ( multiplier < 0 && next < target && next * multiplier === start)) {
       return Infinity;
     }
     start = next;
