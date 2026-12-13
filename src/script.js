@@ -5,8 +5,15 @@
  * @returns {number} Example: 5 -> 15 (1+2+3+4+5)
  */
 function sumWithWhile(n) {
-  // TODO: Implement function using while loop
+  let sum = 0;
+  let i = 1;
+
+  while (i <= n) {
+    sum += i;
+    i++;
 }
+
+  return sum;
 
 /**
  * Task 3.2: Створити рядок із чисел, відлічуючи від start назад до 1 через пробіл.
@@ -15,7 +22,11 @@ function sumWithWhile(n) {
  * @returns {string} Example: 3 -> "3 2 1"
  */
 function countDownString(start) {
-  // TODO: Implement function using while(start)
+  const numbers = [];
+
+  while (start) {
+    nambers.push(start);
+    start--;
 }
 
 /**
@@ -26,7 +37,15 @@ function countDownString(start) {
  * @returns {string} Example: ("hi", 3) -> "hihihi", ("hi", 0) -> "hi"
  */
 function doWhileAtLeastOnce(str, times) {
-  // TODO: Implement function using do...while loop
+  let result = "";
+  let count =0;
+
+  do {
+    result += str;
+    count++;
+  } while (count < times);
+
+  return result;
 }
 
 /**
@@ -36,8 +55,13 @@ function doWhileAtLeastOnce(str, times) {
  * @returns {number} Example: 5 -> 120 (1 * 2 * 3 * 4 * 5)
  */
 function factorialWithFor(n) {
-  // TODO: Implement function using for loop
+let result = 1;
+
+  for (let i = 2; i <= n; i++) {
+    result *= i;
 }
+
+  return result;
 
 /**
  * Task 3.5: Обчислити суму всіх парних чисел від 2 до max включно за допомогою циклу for з кроком i += 2.
@@ -45,8 +69,13 @@ function factorialWithFor(n) {
  * @returns {number} Example: 10 -> 30 (2+4+6+8+10)
  */
 function sumEvenUpTo(max) {
-  // TODO: Implement function using for loop with i += 2
+let sum =0;
+
+  for (let i = 2; i <= max; i += 2) {
+    sum += i;
 }
+
+  return sum;
 
 /**
  * Task 3.6: Знайти перше ціле число, більше або рівне start, яке націло ділиться на divisor.
