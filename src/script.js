@@ -85,8 +85,13 @@ let sum =0;
  * @returns {number} Example: (7, 3) -> 9
  */
 function findFirstDivisible(start, divisor) {
-  // TODO: Implement function using for loop with omitted start section
+  if (!Number.isInteger(divisor) || divisor === 0) {
+    return NaN;
 }
+
+  let number = Math.ceil(start);
+
+  for 
 
 /**
  * Task 3.7: Отримати підрядок із символів рядка str до першого входження stopChar.
